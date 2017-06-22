@@ -1,6 +1,4 @@
-# Introduction
-
-MongoSyphon is an Extract/Transform/Load (ETL) Engine designed specifically to transform and transfer data from Relational databases such as MySQL, Postgres and Oracle to document structures in MongoDB.
+**MongoSyphon** is an Extract/Transform/Load (*ETL*) Engine designed specifically to transform and transfer data from Relational databases such as MySQL, Postgres and Oracle to document structures in MongoDB.
 
 It has been designed specifically to target MongoDB and to make use of the powerful update facilities it provides. This differs from many other ETL tools which target relational structures and have a minimal MongoDB add-on. MongoSyphon can be used both for an initial bulk transfer and for ongoing updates.
 
