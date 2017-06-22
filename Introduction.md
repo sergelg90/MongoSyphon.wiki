@@ -1,3 +1,5 @@
+## MongoSyphon
+
 **MongoSyphon** is an Extract/Transform/Load (**ETL**) Engine designed specifically to transform and transfer data from Relational databases such as **MySQL**, **Postgres** and **Oracle** to document structures in **MongoDB**.
 
 It has been designed specifically to target **MongoDB** and to make use of the powerful update facilities it provides. This differs from many other **ETL** tools which target relational structures and have a minimal **MongoDB** add-on. **MongoSyphon** can be used both for an initial bulk transfer and for ongoing updates.
@@ -11,3 +13,16 @@ It is also assumed that the user is able to understand and define the **MongoDB*
 A core tenet of **MongoSyphon** is to push work to either the source or to **MongoDB** wherever possible. The engine itself is intended to me small, lightweight and fast without huge memory requirements.
 
 There is no GUI for **MongoSyphon**, scheduling should be via **cron** or similar for ongoing processes.
+
+## WARNING
+
+**MongoSyphon is an alpha stage, open-source tool and has the following characteristics**
+
+* Not well enough tested
+* Limited Error Handling
+* At-will support from the Author
+
+These will improve over time but usage is **at your own risk** and there are no implied warranties or promises it won't eat your data or lie to you.
+
+Please report any bugs of issues you find. This is released with an Apache 2.0 license.
+
